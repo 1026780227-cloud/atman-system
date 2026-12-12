@@ -14,11 +14,7 @@
 
 One production line strings the whole world together:
 
-```
-a human life ──compress──> Atman (the conclusion) ──purify──> the Interface ──> overwrite matter
-     ↑                                                                              │
-     └──────────── license ("this way of living is permitted") ←───────────────────┘
-```
+![The production line](docs/assets/01_production-line.svg)
 
 Three variables drive the entire system:
 
@@ -60,6 +56,8 @@ Plus one commensurable medium:
 | Weakness | one broken link wipes the whole board | crushed by the free market |
 
 **Two philosophies of making, in one world. Not advanced vs. backward — two positions on the same axis.**
+
+![The only axis](docs/assets/02_kappa-tolerance-axis.svg)
 
 ---
 
