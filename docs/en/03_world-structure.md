@@ -78,6 +78,8 @@ Its only reason to survive is — **what it supplies isn't concentration, it's a
 
 ## 4. The Interface (three layers, none dispensable)
 
+![The Interface: three layers](../assets/03_interface-three-layers.svg)
+
 | Layer | Does what | Humans | Higher beings |
 |:--|:--|:--|:--|
 | ① Command layer | Thought → executable encoding | Yes | Yes |

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="380" viewBox="0 0 1040 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1040" height="380" fill="#ffffff"/>
+  <text x="40" y="34" font-size="13" letter-spacing="2.5" fill="#9ca3af">THE PRODUCTION LINE</text>
+
+  <!-- node 1 -->
+  <rect x="40" y="92" width="200" height="80" rx="4" fill="#f9fafb" stroke="#111827" stroke-width="1.6"/>
+  <text x="140" y="126" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">a human life</text>
+  <text x="140" y="148" font-size="12" fill="#6b7280" text-anchor="middle">lived, felt, then ended</text>
+
+  <!-- node 2 -->
+  <rect x="300" y="92" width="200" height="80" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <text x="400" y="126" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">Atman</text>
+  <text x="400" y="148" font-size="12" fill="#6b7280" text-anchor="middle">the conclusion, not the feeling</text>
+
+  <!-- node 3 -->
+  <rect x="560" y="92" width="200" height="80" rx="4" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
+  <text x="660" y="126" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">the Interface</text>
+  <text x="660" y="148" font-size="12" fill="#6b7280" text-anchor="middle">a device, not a bloodline</text>
+
+  <!-- node 4 -->
+  <rect x="820" y="92" width="180" height="80" rx="4" fill="#fef2f2" stroke="#b3261e" stroke-width="1.8"/>
+  <text x="910" y="126" font-size="16" font-weight="600" fill="#b3261e" text-anchor="middle">overwrite matter</text>
+  <text x="910" y="148" font-size="12" fill="#b3261e" text-anchor="middle">no seam left behind</text>
+
+  <!-- forward arrows -->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111827"/>
+    </marker>
+    <marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/>
+    </marker>
+  </defs>
+  <line x1="240" y1="132" x2="294" y2="132" stroke="#111827" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="500" y1="132" x2="554" y2="132" stroke="#111827" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="760" y1="132" x2="814" y2="132" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ared)"/>
+
+  <text x="267" y="122" font-size="11" fill="#6b7280" text-anchor="middle">compress</text>
+  <text x="527" y="122" font-size="11" fill="#6b7280" text-anchor="middle">purify</text>
+  <text x="787" y="122" font-size="11" fill="#b3261e" text-anchor="middle">strike</text>
+
+  <!-- Ya-Atman branch -->
+  <line x1="400" y1="172" x2="400" y2="216" stroke="#9ca3af" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <rect x="300" y="216" width="200" height="58" rx="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="400" y="240" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">Ya-Atman</text>
+  <text x="400" y="259" font-size="11" fill="#6b7280" text-anchor="middle">dilute grade · volume over purity</text>
+
+  <!-- return: license -->
+  <path d="M140,172 L140,320 L910,320 L910,178" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="620" y="332" width="24" height="3" fill="#ffffff"/>
+  <text x="525" y="342" font-size="12.5" fill="#1d4ed8" text-anchor="middle">license — “this way of living is permitted”</text>
+</svg>
