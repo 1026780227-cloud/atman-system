@@ -13,8 +13,8 @@
 | **A2** | Sync → predictability → extractability | A group that is not synced, however strong its emotion, can still be exploited at scale | ✓ |
 | **A3** | Repeating the same narrative against the same batch of people yields diminishing return per hit | Re-running a hit from ten years ago, at equal traffic, shows emotional response rising year over year | ✓ (no data on the time constant) |
 | **A4** | Atman = the **conclusion** compressed on the Shuangling side and stamped (the pain itself is in the Six Po, not in Shuangling) | At natural death, strongly anchored events and daily micro-waves show no significant difference in retention ratio | ● |
-| **A5** | Ya-Atman = the real-time residue of the Six Po broadcast, **must be integrated externally** to take form | Scattered flow gathers into an individual on its own | ● |
-| **A6** | The two production lines are **split by content**: Ya-Atman **has amplitude, no conclusion** | Material from pure residue sources can carry fine craft / high-dimensional engineering | ● |
+| **A5** | Sub-Atman = the real-time residue of the Six Po broadcast, **must be integrated externally** to take form | Scattered flow gathers into an individual on its own | ● |
+| **A6** | The two production lines are **split by content**: Sub-Atman **has amplitude, no conclusion** | Material from pure residue sources can carry fine craft / high-dimensional engineering | ● |
 | **A7** | Upper beings **do not self-produce** Atman | An upper-tier individual observed producing usable spectrum autonomously with no external input | ⚪ |
 | **A8** | The Interface is **access / a device**, not body structure | Only a specific bloodline can use it; the instrument fails the moment it changes hands | ● |
 | **A9** | Addition and overwrite are two paradigms | A made thing appears that has "seams, but material generated in situ" | ✓ |
