@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, Helvetica, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#0b0e11"/>
+
+  <!-- grid -->
+  <g stroke="#171c23" stroke-width="1">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <!-- top label -->
+  <text x="100" y="112" font-size="21" letter-spacing="6" fill="#5b6673">短篇小说 · FICTION</text>
+  <line x1="100" y1="132" x2="470" y2="132" stroke="#2a323c" stroke-width="1"/>
+
+  <!-- huge number -->
+  <text x="96" y="520" font-size="300" font-weight="700" fill="#f2f5f7" letter-spacing="-6">99.7</text>
+  <text x="760" y="520" font-size="120" font-weight="700" fill="#c0392b">%</text>
+
+  <!-- subtitle -->
+  <text x="104" y="590" font-size="34" fill="#9aa6b2">三号院 480 户 · 对齐率 · 全片区第一</text>
+  <line x1="104" y1="628" x2="900" y2="628" stroke="#c0392b" stroke-width="5"/>
+
+  <!-- bottom line -->
+  <text x="104" y="700" font-size="30" fill="#c9d1d9">一场雨之后，它掉到了 96.2</text>
+  <text x="104" y="748" font-size="24" fill="#5b6673">停水三天 · 480 户提水 · 一个人的十分钟</text>
+
+  <!-- signature -->
+  <text x="104" y="830" font-size="22" fill="#3f4854">金黄日月</text>
+
+  <!-- the grid of aligned slots: 6 x 5, one empty in red -->
+  <g>
+    <rect x="1010" y="200" width="70" height="70" fill="#232b34"/>
+    <rect x="1104" y="200" width="70" height="70" fill="#232b34"/>
+    <rect x="1198" y="200" width="70" height="70" fill="#232b34"/>
+    <rect x="1292" y="200" width="70" height="70" fill="#232b34"/>
+    <rect x="1386" y="200" width="70" height="70" fill="#232b34"/>
+
+    <rect x="1010" y="294" width="70" height="70" fill="#232b34"/>
+    <rect x="1104" y="294" width="70" height="70" fill="#232b34"/>
+    <rect x="1198" y="294" width="70" height="70" fill="#232b34"/>
+    <rect x="1292" y="294" width="70" height="70" fill="#232b34"/>
+    <rect x="1386" y="294" width="70" height="70" fill="#232b34"/>
+
+    <rect x="1010" y="388" width="70" height="70" fill="#232b34"/>
+    <rect x="1104" y="388" width="70" height="70" fill="#232b34"/>
+    <rect x="1198" y="388" width="70" height="70" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 6"/>
+    <rect x="1292" y="388" width="70" height="70" fill="#232b34"/>
+    <rect x="1386" y="388" width="70" height="70" fill="#232b34"/>
+
+    <rect x="1010" y="482" width="70" height="70" fill="#232b34"/>
+    <rect x="1104" y="482" width="70" height="70" fill="#232b34"/>
+    <rect x="1198" y="482" width="70" height="70" fill="#232b34"/>
+    <rect x="1292" y="482" width="70" height="70" fill="#232b34"/>
+    <rect x="1386" y="482" width="70" height="70" fill="#232b34"/>
+
+    <rect x="1010" y="576" width="70" height="70" fill="#232b34"/>
+    <rect x="1104" y="576" width="70" height="70" fill="#232b34"/>
+    <rect x="1198" y="576" width="70" height="70" fill="#232b34"/>
+    <rect x="1292" y="576" width="70" height="70" fill="#232b34"/>
+    <rect x="1386" y="576" width="70" height="70" fill="#232b34"/>
+  </g>
+  <text x="1010" y="700" font-size="20" fill="#5b6673" letter-spacing="2">48 个回路 · 47 个在平台上</text>
+  <text x="1010" y="732" font-size="20" fill="#c0392b" letter-spacing="2">一个在人的手上</text>
+</svg>
