@@ -20,7 +20,7 @@
                       │
           ┌───────────┴───────────┐
           ▼                       ▼
-   Block (Atman)                  Vapor (Ya-Atman)
+   Block (Atman)                  Vapor (Sub-Atman)
           │                       │
 ⑤ Purification   noise removal    │  external collection, packaging
           │                       │
@@ -58,7 +58,7 @@ the Six Po broadcast in real time but **do not store**; only events that qualify
 
 ## 3. The Two Production Lines Side by Side
 
-| Item | Main line (Atman) | Secondary line (Ya-Atman) |
+| Item | Main line (Atman) | Secondary line (Sub-Atman) |
 |:--|:--|:--|
 | State of matter | Solid (block) | Vapor (residual flow) |
 | Timing | End of lifespan | Real time |
