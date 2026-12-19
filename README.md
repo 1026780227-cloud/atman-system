@@ -8,6 +8,8 @@
 **What it is not**: not a religion, not a prophecy, not a claim that the world actually works this way.
 **What it is**: a set of structural hypotheses that **can be flipped by changing their parameters**. Its value is not in being right — it is in **being willing to be falsified**.
 
+**Read the story first, then the structure**: [`STORY.md`](STORY.md) — a story about gods, humans, and a herb a snake ate (~1,300 words, 3 minutes). [中文版](STORY.zh-CN.md)
+
 ---
 
 ## The 30-second version
