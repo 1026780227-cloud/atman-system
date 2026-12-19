@@ -11,7 +11,7 @@
 |:--|:--|:--|
 | **Akha stock** | The stock of emotion and memory on a living person that has **not yet condensed**. It has a shelf life; one sync consumes one unit | ✗ Treated as "solid energy" (it is not solid, it is a consumable) |
 | **Atman** | **The little bit of "conclusion" left when a whole life is compressed**: judgment, results, the one sentence that remains once a thing carved into you has been thought through. A person dies and it takes form; the whole package is extractable | ✗ Treated as "emotion" or "all memory". **Emotion is not Atman; the conclusion of emotion is** |
-| **Ya-Atman** | The daily **emotional residue flow** a living person scatters outward, collected externally and packaged into a low-purity unit — the dilute grade, not a sub-species. No "terminal signature" | ✗ Treated as a lower-tier Atman — **it is a different state of matter** (gas vs solid), not a cheap build |
+| **Sub-Atman** | The daily **emotional residue flow** a living person scatters outward, collected externally and packaged into a low-purity unit — the dilute grade, not a sub-species. No "terminal signature" | ✗ Treated as a lower-tier Atman — **it is a different state of matter** (gas vs solid), not a cheap build |
 | **residual imprint** | The trace amount left hanging on Taiguang after death, less than one sentence's worth | ✗ Conflated with Atman |
 | **distorted unit** | Contaminated goods produced by "signature forgery" (forging the terminal state) or by "no pre-purification" (raw noise sent straight through). Negative value; it spreads | ✗ Treated as waste — it can contaminate the whole line |
 
@@ -66,7 +66,7 @@
 | **overwrite** | The upper being's way of making: issue a template and let matter grow into it. **No seams, formed in one piece, composition generated in situ** |
 | **pre-purification** | Unpurified material carries noise; sent straight to the Interface it makes unstable structures. Hence fractional distillation must come first |
 | **configurational tolerance** | Coarse tuning permits "local distortion + in-situ repair"; fine tuning demands "formed in one pass, no seams" |
-| **signature forgery** | Forging the "terminal signature" to raise Ya-Atman into Atman. One of the main causes of distortion |
+| **signature forgery** | Forging the "terminal signature" to raise Sub-Atman into Atman. One of the main causes of distortion |
 
 ## G. Economics
 
