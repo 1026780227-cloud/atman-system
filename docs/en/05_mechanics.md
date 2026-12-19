@@ -54,7 +54,7 @@ Three resources:
 ```
 ① Assemble   install/swap plugins  →  ② Broadcast carrier (request sync)
                               ↓ resolve: core–carrier match × stock remaining
-③ Settle     output: Atman (small quantity, high value) / Ya-Atman (large quantity, low value) / distortion (contamination)
+③ Settle     output: Atman (small quantity, high value) / Sub-Atman (large quantity, low value) / distortion (contamination)
                               ↓
 ④ Event      draw one event card (regular / disaster)
 ```
@@ -68,7 +68,7 @@ sync success rate    = Σ carrier strength × core match × min(1, stock/demand)
 κ output             = sync success rate × mutagen coefficient
 tolerance            = shell base tolerance − Σ mutagen penalty
 conclusion output (Atman) = ME intact ? ⌊κ / threshold⌋ : 0
-residual output (Ya-Atman) = stock consumed × 0.6      // high volume, low unit price
+residual output (Sub-Atman) = stock consumed × 0.6      // high volume, low unit price
 distortion check     = if "unpurified" or "signature forgery" was used this turn → produce 1 contamination marker
 ```
 
